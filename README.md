@@ -1,13 +1,13 @@
 <p align="center"><img src="icon.png" width="120" alt="PlyrMacro"></p>
 <h1 align="center">PlyrMacro</h1>
 <p align="center">AFK fishing for Fisch on Windows</p>
-<p align="center"><a href="https://github.com/loifx/PlyrMacro/releases/latest"><b>Download</b></a></p>
+<p align="center"><a href="https://github.com/plyrofficial/PlyrMacro/releases/latest"><b>Download</b></a></p>
 
 PlyrMacro reads screen pixels and sends mouse and keyboard input, nothing else.
 
 ## Install
 
-1. Download the zip from the [latest release](https://github.com/loifx/PlyrMacro/releases/latest) and extract it completely.
+1. Download the zip from the [latest release](https://github.com/plyrofficial/PlyrMacro/releases/latest) and extract it completely.
 2. Start `PlyrMacro.exe`.
 3. Pick a rod on the **Rods** page and press **Select and start**.
 
