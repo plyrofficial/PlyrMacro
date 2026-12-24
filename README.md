@@ -38,3 +38,7 @@ Settings and logs are stored in `%LOCALAPPDATA%\PlyrMacro`.
 
 Automation can break the rules of Roblox or Fisch and may get an account banned. Use it at your own risk.
 PlyrMacro is free, not for sale, and not affiliated with Roblox or Fisch.
+
+## License
+
+Free for personal use. Selling, re-uploading and modified versions are not allowed, see [LICENSE](LICENSE).
