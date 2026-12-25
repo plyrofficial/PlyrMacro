@@ -16,7 +16,7 @@ The app is not signed, so Windows may show "unknown publisher". The SHA-256 is o
 
 ## Game settings
 
-- Fullscreen (F11), any resolution
+- Fullscreen (F11). 16:9 screens such as 1920x1080 or 2560x1440 fit best. On other shapes, use **Vision > Set area** if the reel bar is not found
 - UI Navigation off, Camera Mode Default (Classic), Shift Lock off
 - Graphics on manual, level 1-3
 - Night Light, HDR, f.lux and GPU filters off
