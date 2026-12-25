@@ -4,7 +4,7 @@
 <p align="center"><a href="https://github.com/plyrofficial/PlyrMacro/releases/latest"><b>Download</b></a></p>
 
 PlyrMacro reads screen pixels and sends mouse and keyboard input.
-It also checks GitHub for signed updates and shows your session on your Discord profile. Both can be turned off under **Settings**.
+It also checks GitHub for new versions, installs signed updates 15 seconds after a message, and shows your session on your Discord profile. Automatic installing and the Discord status can be turned off under **Settings**.
 
 ## Install
 
